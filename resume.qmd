@@ -26,9 +26,9 @@ Washington, DC · [m.a.yassin707@gmail.com](mailto:m.a.yassin707@gmail.com) · [
 **Massive Data Institute**, Washington, DC\
 *Data Science Researcher*, May 2026 – Present
 
-- Designed and implemented a deepfake provenance-analysis prototype for TrueMedia (private beta), tracing 7 cases across 168 appearances on 10 platforms; automated coordination detection matched published DFRLab and Cyabra attributions
-- Built a config-driven pipeline analyzing 10,000+ election-related posts, comments and ads across 6 social media platforms in four 2026 Senate races; findings on AI-generated content were presented to senior security officials to inform policy
-- Analyzed 36,000+ user judgments and 1,100+ free-text responses for a PNAS-under-review study of AI vs. human content detection, building a 14-category coding framework that showed which user strategies predict accuracy
+- Designed and built a deepfake provenance prototype for TrueMedia that traces origin, spread and reception, covering 7 cases and 168 appearances on 10 platforms, with image-variant clustering and a spread score for each case
+- Built a config-driven pipeline that collected 100,000+ election posts and ads from 15 platforms in six 2026 midterm states and documented 46 AI content cases; findings fed my advisor's briefings to former national security advisors
+- Analyzed 36,000+ user judgments and 1,100+ free-text responses for a study under review at PNAS on AI vs. human content detection, building a 14-category coding framework that showed which user strategies predict accuracy
 
 **Yallah Medical**, Remote, US\
 *Product Marketing Intern*, June 2025 – August 2025
